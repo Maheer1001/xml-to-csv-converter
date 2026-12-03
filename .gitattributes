@@ -1,3 +1,8 @@
 # Keep test files and fixtures LF on every OS: bats needs LF scripts, and
 # fixtures are compared byte-for-byte with the (LF) script output.
 tests/** text eol=lf
+
+# Generated outputs are LF (what the scripts write), so re-running the README
+# commands leaves a clean working tree even with core.autocrlf=true.
+*.csv text eol=lf
+students.txt text eol=lf
